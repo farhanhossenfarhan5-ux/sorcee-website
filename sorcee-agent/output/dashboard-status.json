@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "mode": "DRY RUN",
-  "ai_status": "Gemini generated content using backup model gemini-3.5-flash-lite",
+  "ai_status": "Gemini generated content using primary model gemini-3.8-flash",
   "facebook_status": "skipped: Facebook credentials not configured",
   "instagram_status": "skipped: Instagram account token or public image URL missing",
   "approved_emails_sent": 0,
   "email_status": "no approved leads",
   "linkedin_status": "draft created; no automated connection requests",
   "website_files_changed": false,
-  "social_draft": "Looking for a reliable Bangladesh-based sourcing coordinator to connect your global brand with local production partners? SORCEE bridges the gap between your design vision and skilled garment factories, managing the entire sourcing and production coordination process with an accessible MOQ of just 50 pieces per style. Streamline your supply chain and bring your apparel collections to life with transparency and expert on-the-ground support. \n\nReady to start your next production run? Request a quote today: https://farhanhossenfarhan5-ux.github.io/sorcee-website/request-a-quote.html\n\n#ApparelSourcing #BangladeshApparel #B2BFashion #GarmentProduction #Sorcee",
-  "report_file": "../sorcee-agent/output/report-2026-12-03.md",
-  "updated_at_utc": "2026-12-03T01:50:30.336402+00:00"
+  "social_draft": "Looking to produce apparel in Bangladesh",
+  "report_file": "../sorcee-agent/output/report-2026-12-04.md",
+  "updated_at_utc": "2026-12-04T04:01:31.161567+00:00"
 }
