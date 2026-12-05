@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "mode": "DRY RUN",
   "ai_status": "Gemini generated content using primary model gemini-3.8-flash",
   "facebook_status": "skipped: Facebook credentials not configured",
@@ -8,7 +8,7 @@
   "email_status": "no approved leads",
   "linkedin_status": "draft created; no automated connection requests",
   "website_files_changed": false,
-  "social_draft": "Looking to produce apparel in Bangladesh",
-  "report_file": "../sorcee-agent/output/report-2026-12-04.md",
-  "updated_at_utc": "2026-12-04T04:01:31.161567+00:00"
+  "social_draft": "Content:**\n    *   *",
+  "report_file": "../sorcee-agent/output/report-2026-12-05.md",
+  "updated_at_utc": "2026-12-05T11:38:35.685369+00:00"
 }
