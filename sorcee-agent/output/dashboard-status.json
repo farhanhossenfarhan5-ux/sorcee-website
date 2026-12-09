@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "mode": "DRY RUN",
   "ai_status": "Gemini generated content using backup model gemini-3.5-flash-lite",
   "facebook_status": "skipped: Facebook credentials not configured",
@@ -8,7 +8,7 @@
   "email_status": "no approved leads",
   "linkedin_status": "draft created; no automated connection requests",
   "website_files_changed": false,
-  "social_draft": "Struggling to find reliable apparel production partners in Bangladesh? SORCEE bridges the gap between global brands and vetted local factories, coordinating your sourcing and production from start to finish. With a flexible Minimum Order Quantity (MOQ) of just 50 pieces, we help bring your apparel designs to life efficiently and transparently. Let us streamline your supply chain and connect you with the right manufacturing expertise for your brand. \n\nReady to get started? Request a quote today: https://farhanhossenfarhan5-ux.github.io/sorcee-website/request-a-quote.html\n\n#ApparelSourcing #BangladeshManufacturing #B2BFashion #SupplyChainManagement #ClothingProduction",
-  "report_file": "../sorcee-agent/output/report-2026-12-08.md",
-  "updated_at_utc": "2026-12-08T14:02:34.013705+00:00"
+  "social_draft": "Streamline your apparel production in Bangladesh with SORCEE. As your trusted sourcing coordinator, we bridge the gap between global brands and local manufacturing partners. Whether you are launching a new line or scaling existing production, we coordinate end-to-end sourcing and manufacturing with an accessible MOQ of just 50 pieces per style. Let us handle factory coordination, quality oversight, and production management so you can focus on growing your brand. \n\nReady to bring your designs to life? Request a quote today: https://farhanhossenfarhan5-ux.github.io/sorcee-website/request-a-quote.html\n\n#ApparelSourcing #BangladeshManufacturing #B2BFashion #ClothingProduction #Sorcee",
+  "report_file": "../sorcee-agent/output/report-2026-12-09.md",
+  "updated_at_utc": "2026-12-09T16:11:22.434731+00:00"
 }
