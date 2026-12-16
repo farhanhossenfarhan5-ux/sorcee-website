@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "mode": "DRY RUN",
   "ai_status": "Gemini generated content using backup model gemini-3.5-flash-lite",
   "facebook_status": "skipped: Facebook credentials not configured",
@@ -8,7 +8,7 @@
   "email_status": "no approved leads",
   "linkedin_status": "draft created; no automated connection requests",
   "website_files_changed": false,
-  "social_draft": "Global apparel brands looking for reliable production partners in Bangladesh often struggle to coordinate local manufacturing efficiently. SORCEE bridges that gap. As your dedicated sourcing coordinator, we connect you with trusted local factories to streamline production from start to finish. Whether you are testing a new line with an MOQ of just 50 pieces or scaling up, we manage the coordination details so you don't have to. \n\nReady to simplify your apparel sourcing journey? Request a customized quote today: https://farhanhossenfarhan5-ux.github.io/sorcee-website/request-a-quote.html\n\n#ApparelSourcing #BangladeshManufacturing #B2BFashion #SupplyChainManagement #Sorcee",
-  "report_file": "../sorcee-agent/output/report-2026-12-15.md",
-  "updated_at_utc": "2026-12-15T22:51:49.334063+00:00"
+  "social_draft": "Streamline your apparel production in Bangladesh with SORCEE. We bridge the gap between global fashion brands and trusted local manufacturing partners, coordinating your sourcing and production needs seamlessly from start to finish. \n\nWhether you are launching a new collection or scaling your current line, we make small-batch manufacturing accessible with an MOQ starting at just 50 pieces. Let us handle the coordination while you focus on building your brand.\n\nReady to start your next production run? Request a custom quote today:\nhttps://farhanhossenfarhan5-ux.github.io/sorcee-website/request-a-quote.html\n\n#ApparelSourcing #BangladeshManufacturing #B2BFashion #TextileSourcing #FashionProduction",
+  "report_file": "../sorcee-agent/output/report-2026-12-16.md",
+  "updated_at_utc": "2026-12-16T14:07:22.114693+00:00"
 }
