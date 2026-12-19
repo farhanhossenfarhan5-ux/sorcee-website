@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "mode": "DRY RUN",
   "ai_status": "Gemini generated content using primary model gemini-3.8-flash",
   "facebook_status": "skipped: Facebook credentials not configured",
@@ -8,7 +8,7 @@
   "email_status": "no approved leads",
   "linkedin_status": "draft created; no automated connection requests",
   "website_files_changed": false,
-  "social_draft": "Drafting Content:**",
-  "report_file": "../sorcee-agent/output/report-2026-12-18.md",
-  "updated_at_utc": "2026-12-18T09:17:01.727562+00:00"
+  "social_draft": "Drafting the Content:**",
+  "report_file": "../sorcee-agent/output/report-2026-12-19.md",
+  "updated_at_utc": "2026-12-19T08:58:16.253904+00:00"
 }
