@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "mode": "DRY RUN",
   "ai_status": "Gemini generated content using backup model gemini-3.5-flash-lite",
   "facebook_status": "skipped: Facebook credentials not configured",
@@ -8,7 +8,7 @@
   "email_status": "no approved leads",
   "linkedin_status": "draft created; no automated connection requests",
   "website_files_changed": false,
-  "social_draft": "Connecting global brands with Bangladesh’s trusted apparel manufacturers, SORCEE streamlines your supply chain from sourcing to production. Whether you are launching a new line or scaling your collection, we coordinate every step with local factories to bring your designs to life—with an accessible MOQ of just 50 pieces per style. \n\nReady to simplify your next production run? Connect with our team to discuss your project requirements and request a customized quote today: https://farhanhossenfarhan5-ux.github.io/sorcee-website/request-a-quote.html\n\n#ApparelSourcing #GarmentManufacturing #BangladeshApparel #B2BFashion #Sorcee",
-  "report_file": "../sorcee-agent/output/report-2026-12-22.md",
-  "updated_at_utc": "2026-12-22T09:58:04.577375+00:00"
+  "social_draft": "Streamline your apparel production in Bangladesh with SORCEE. As your dedicated sourcing coordinator, we connect global brands with trusted local factories, managing the entire journey from initial sourcing to final production with a flexible MOQ of just 50 pieces. Let us simplify your supply chain and bring your designs to life efficiently. \n\nReady to start your next run? Request a custom quote today: https://farhanhossenfarhan5-ux.github.io/sorcee-website/request-a-quote.html\n\n#ApparelSourcing #BangladeshManufacturing #B2BFashion #SupplyChainManagement #ClothingProduction",
+  "report_file": "../sorcee-agent/output/report-2026-12-23.md",
+  "updated_at_utc": "2026-12-23T09:42:00.334613+00:00"
 }
